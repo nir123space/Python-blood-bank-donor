@@ -1,0 +1,2 @@
+# Python-blood-bank-donor
+THE DONOR DETAILS ARE STORE IN THE DATA BASE 
